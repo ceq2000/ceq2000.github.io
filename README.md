@@ -11,7 +11,7 @@ A one-page profile for my AI process automation work: what I build (workflows in
 
 - AI process automation with n8n: https://github.com/ceq2000/n8n-ai-automations
 - EventRadar, an AI-researched event calendar: https://github.com/ceq2000/eventradar
-- PipelineMgr, a B2B sales pipeline manager: https://github.com/ceq2000/pipelinemgr
+- PipelineMgr, a B2B sales pipeline manager: https://github.com/ceq2000/pipelinemgr (live demo: https://pipelinemgr-ptbq.vercel.app/)
 
 ## Tech
 
